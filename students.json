@@ -1,0 +1,36 @@
+
+[
+    {
+        "student_id": 1,
+        "name": "Akshaya",
+        "marks": {
+            "Python": 95,
+            "Java": 85,
+            "Database": 90
+        },
+        "average": 90,
+        "grade": "A"
+    },
+    {
+        "student_id": 2,
+        "name": "Rahul",
+        "marks": {
+            "Python": 75,
+            "Java": 80,
+            "Database": 85
+        },
+        "average": 80,
+        "grade": "B"
+    },
+    {
+        "student_id": 3,
+        "name": "Priya",
+        "marks": {
+            "Python": 65,
+            "Java": 70,
+            "Database": 75
+        },
+        "average": 70,
+        "grade": "C"
+    }
+]
