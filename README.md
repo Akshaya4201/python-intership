@@ -1,60 +1,49 @@
+# Weather Report from a Public API
 
-# Student Grade Book with Classes
-
-## Project Description
-This project is a Student Grade Book developed using Python.
-It uses Object-Oriented Programming (OOP) concepts and JSON
-to manage student information, marks, averages and grades.
+## Objective
+Fetch weather information for any city using the free Open-Meteo public API.
 
 ## Features
-- Create Student and Course classes.
-- Add marks for different courses.
-- Calculate student averages.
-- Assign grades based on average marks.
-- Save student information in JSON format.
-- Load student information from JSON files.
-- Perform automated testing using unittest.
+- Accepts a city name from the user.
+- Finds city coordinates using Open-Meteo Geocoding API.
+- Fetches today's weather forecast.
+- Displays maximum and minimum temperature.
+- Displays chance of rain and wind speed.
+- Handles unknown cities, internet errors and timeouts.
 
-## Technologies Used
-- Python
-- Object-Oriented Programming
-- JSON
-- Unittest
+## Requirements
+Install the requests library:
 
-## Grading System
-
-| Average Marks | Grade |
-|---|---|
-| 90-100 | A |
-| 80-89 | B |
-| 70-79 | C |
-| 60-69 | D |
-| Below 60 | F |
-
-## Project Files
-- student_grade_book.py - Main Python program.
-- test_student_grade_book.py - Unit testing file.
-- students.json - Student data storage.
-- README.md - Project documentation.
+```bash
+pip install requests
+```
 
 ## How to Run
 
-Run the main Python file:
+```bash
+python weather_report.py
+```
 
-python student_grade_book.py
+## Sample Output
 
-Run the unit tests:
+```text
+Enter city name: Hyderabad
 
-python -m unittest -v
+===== WEATHER REPORT =====
+City: Hyderabad
+Country: India
+Maximum Temperature: 30.0 °C
+Minimum Temperature: 20.0 °C
+Chance of Rain: 10 %
+Wind Speed: 15.0 km/h
+==========================
+```
 
-## Testing
-The project includes six unit tests to verify:
-- Adding marks.
-- Calculating averages.
-- Calculating grades.
-- Validating marks.
-- Adding students to courses.
+*Note: Sample values are illustrative. Actual weather values will vary.*
 
-## Conclusion
-This project demonstrates Python classes, JSON data
-handling and automated testing using unittest.
+## API Used
+- https://geocoding-api.open-meteo.com/
+- https://api.open-meteo.com/
+
+## Error Handling
+The program handles unknown cities, connection errors, request timeouts and invalid API responses.
