@@ -47,3 +47,66 @@ Wind Speed: 15.0 km/h
 
 ## Error Handling
 The program handles unknown cities, connection errors, request timeouts and invalid API responses.
+
+
+
+
+
+---
+
+# Task 5: File Organiser Automation Script
+
+## Objective
+Automatically organise files into different folders based on their file extensions using Python.
+
+## Features
+- Organises Images, Documents, Videos, Audio and Other files.
+- Uses pathlib to manage file paths.
+- Provides a dry-run option to preview file movements.
+- Creates a log file named organiser.log.
+- Handles errors and existing files safely.
+
+## Requirements
+Python 3 (standard library only).
+
+## How to Run
+
+Preview file movements without moving files:
+
+```bash
+python file_organiser.py "practice_folder" --dry-run
+```
+
+Organise the files:
+
+```bash
+python file_organiser.py "practice_folder"
+```
+
+## Sample Output
+
+```text
+Would move: photo.jpg -> Images/
+Would move: notes.pdf -> Documents/
+Would move: video.mp4 -> Videos/
+Would move: song.mp3 -> Audio/
+```
+
+## Sample Log
+
+```text
+Moved: photo.jpg -> Images
+Moved: notes.pdf -> Documents
+Moved: video.mp4 -> Videos
+Moved: song.mp3 -> Audio
+```
+
+## Safety
+Always test using a copy of a practice folder. Use the dry-run option before moving files.
+
+## Concepts Used
+- Python pathlib
+- shutil
+- logging
+- argparse
+- File handling and automation
